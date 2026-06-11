@@ -36,7 +36,7 @@ except ImportError:
 # ==================== КОНФИГ ====================
 
 BOT_TOKEN = "8752940662:AAFyVnEOZ7V-r0yHRjo8w_6boCPsn8dJPGs"
-ADMIN_ID = 123456789
+ADMIN_ID = 8632861931
 CRYPTO_BOT_TOKEN = "590556:AAZ7hjb3VgvYjEjr21VaAFRwMFbIHcvqFtJ"
 PRICE_PER_PHONE = 4
 LOG_CHANNEL_ID = -1003948115117
